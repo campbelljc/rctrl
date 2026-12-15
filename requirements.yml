@@ -1,0 +1,25 @@
+name: ray256
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip>=23.1
+  - pip:
+      - ray[rllib,tune,data]==2.56.0
+      - torch==2.13.0
+      - gymnasium==1.2.2
+      - numpy==1.26.4
+      - scipy==1.15.3
+      - pyarrow==25.0.0
+      - networkx==3.4.2
+      - matplotlib==3.10.9
+      - cloudpickle==3.1.2
+      - dill==0.4.1
+      - tqdm==4.68.4
+      - tabulate==0.10.0
+      - --no-binary=pyzmq
+      - pyzmq==27.1.0 --config-settings=cmake.define.ZMQ_DRAFT_API=ON
+      - pyobjc-framework-Quartz==12.2.2; sys_platform == 'darwin'
+      - scikit-learn==1.7.2
+      - openai==2.47.0
+      - pydantic==2.13.4
